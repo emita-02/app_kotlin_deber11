@@ -48,6 +48,16 @@ class MainActivity : AppCompatActivity() {
         myFirstVariable = "¿Ya te has suscrito?"
         println(myFirstVariable)
 
+        // CONSTANTES
+        val myFirstConstant = "¿Te ha gustado el tutorial?"
+        println(myFirstConstant)
+
+        // Una coonstante tiene un unico valor
+        // Por lo que no se puede modificar su valor
+        // myFirstConstant = "Si te ha gustado dale a like"
+
+        val mySecondConstant = myFirstVariable
+        println(mySecondConstant)
     }
 
 }
