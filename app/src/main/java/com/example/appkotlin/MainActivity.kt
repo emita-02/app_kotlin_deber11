@@ -26,8 +26,28 @@ class MainActivity : AppCompatActivity() {
     private fun variablesYConstantes() {
         // Esto es una parte de variables
         var myFirstVariable = "Hello Hackerman!"
-
+        var myFirstNumber = 1
         println(myFirstVariable)
+
+        // Las variables pueden cambiar
+        myFirstVariable = "Bienvenidos a MoureDev"
+        println(myFirstVariable)
+
+        //No se puede cambiar el tipo de dato que se a decidido
+        // en un principio para esa variable
+        // myFirstVariable = 1
+
+        var mySecondVariable = "Suscribete"
+        println(mySecondVariable)
+
+        // Se puede asignar el valor de otras variables
+        mySecondVariable = myFirstVariable
+        // Toma el ultimo valor asignado a myFirstVariable
+        println(mySecondVariable)
+
+        myFirstVariable = "¿Ya te has suscrito?"
+        println(myFirstVariable)
+
     }
 
 }
