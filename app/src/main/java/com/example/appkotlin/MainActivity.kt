@@ -16,6 +16,18 @@ class MainActivity : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+        variablesYConstantes()
+    }
+
+    /*
+     Aqui vamos a hablar
+     de variables y constantes
+    */
+    private fun variablesYConstantes() {
+        // Esto es una parte de variables
+        var myFirstVariable = "Hello Hackerman!"
+
+        println(myFirstVariable)
     }
 
 }
